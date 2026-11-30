@@ -25,7 +25,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/stmfiDb0s6ReZtoV4">
+  <a href="https://share.google/DUnGCsknBbwqbZG9A">
     <img src="https://img.shields.io/badge/📖%20OPEN%20THE%20GUIDE-01579B?style=for-the-badge&logo=google&labelColor=1A1A1A&color=4FC3F7" alt="Open the Guide" />
   </a>
 </div>
@@ -186,7 +186,7 @@ Optimize per game.
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/stmfiDb0s6ReZtoV4">
+  <a href="https://share.google/DUnGCsknBbwqbZG9A">
     <img src="https://img.shields.io/badge/🚀%20START%20THE%20GUIDE-01579B?style=for-the-badge&logo=google&labelColor=1A1A1A&color=4FC3F7" alt="Start the Guide" />
   </a>
 </div>
@@ -307,7 +307,7 @@ Yes — starts from setup.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/stmfiDb0s6ReZtoV4">
+  <a href="https://share.google/DUnGCsknBbwqbZG9A">
     <img src="https://img.shields.io/badge/⬇️%20OPEN%20THE%20GUIDE-01579B?style=for-the-badge&logo=google&labelColor=1A1A1A&color=4FC3F7" alt="Open the Guide" />
   </a>
 </div>
